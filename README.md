@@ -5,12 +5,12 @@
 <h1 align="center">Hi, I'm Martin 👋</h1>
 
 <p align="center">
-  Engineering student at CentraleSupélec · AI agents, robot learning & solvers
+  Engineering student at CentraleSupélec · CS major, Artificial Intelligence specialization
 </p>
 
 ---
 
-I like building things that sit between **AI and the real world**: agents that talk to real APIs, robots that learn to move, and solvers that turn hard problems into logic.
+What I enjoy most: **distributed systems** and software built to run at scale, solid **software engineering**, and **physical AI**, where intelligence leaves the screen and moves real robots.
 
 ### 🚀 Featured projects
 

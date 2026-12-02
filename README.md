@@ -10,7 +10,7 @@
 
 ---
 
-What I enjoy most: **distributed systems** and software built to run at scale, solid **software engineering**, and **physical AI**, where intelligence leaves the screen and moves real robots.
+Interested in distributed systems, software engineering at scale, and physical AI.
 
 ### 🚀 Featured projects
 

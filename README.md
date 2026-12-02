@@ -2,7 +2,7 @@
   <img src="./pixel-portrait.svg" width="320" alt="Pixel portrait of Martin Potier" />
 </p>
 
-<h1 align="center">Hi, I'm Martin 👋</h1>
+<h1 align="center">Martin Potier</h1>
 
 <p align="center">
   Engineering student at CentraleSupélec · CS major, Artificial Intelligence specialization

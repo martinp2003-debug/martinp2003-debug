@@ -23,11 +23,10 @@ Interested in distributed systems, software engineering at scale, and physical A
 
 ### 🧠 Skills
 
-- **AI agents & LLMs**: tool-using agents, MCP servers
-- **Reinforcement learning**: locomotion policies for humanoid robots in simulation
-- **Backend engineering**: REST APIs, async Python, relational databases
-- **Software quality**: automated testing, strict typing, CI, publishing to PyPI
-- **Algorithms**: SAT solving (DPLL), constraint languages
+- **LLM agents & tooling**: designing MCP servers that let models act on real services ([My-Yazio-mcp](https://github.com/martinp2003-debug/My-Yazio-mcp))
+- **Reinforcement learning for robotics**: training humanoid locomotion policies in simulation ([humanoid-rl](https://github.com/K3YB04RD-w4rri0r/humanoid-rl))
+- **Backend engineering**: async APIs, streaming uploads, keeping files and database consistent ([tutogen](https://github.com/lucasabuela/video_tutorial_edition))
+- **Algorithms & constraint solving**: a DPLL SAT solver from scratch and a language that compiles to SAT ([SAT-project](https://github.com/martinp2003-debug/SAT-project))
 
 ### 🛠️ Tools I use
 

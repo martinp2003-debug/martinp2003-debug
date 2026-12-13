@@ -19,7 +19,7 @@ Interested in distributed systems, software engineering at scale, and physical A
 | [**SAT-project**](https://github.com/martinp2003-debug/SAT-project) | A DPLL SAT solver built from scratch, applied to the Meowdoku puzzle, plus a constraint language compiled down to SAT | Python · uv |
 | [**humanoid-rl**](https://github.com/K3YB04RD-w4rri0r/humanoid-rl) | Reinforcement learning for humanoid robots (Booster K1, Unitree G1): training and running locomotion policies such as getting up | Python · MuJoCo · CUDA |
 | [**tutogen**](https://github.com/lucasabuela/video_tutorial_edition) | Turns a raw screen recording into an edited video tutorial (team capstone project) | Python · JS · Docker |
-| [**My-Yazio-mcp**](https://github.com/martinp2003-debug/My-Yazio-mcp) · 🚧 *in progress* | An unofficial MCP server for YAZIO: a typed client for its nutrition data | FastMCP · httpx · Pydantic |
+| [**My-Yazio-mcp**](https://github.com/martinp2003-debug/My-Yazio-mcp) · ✅ [on PyPI](https://pypi.org/project/yazio-mcp/) | An unofficial MCP server for YAZIO: a typed client for its nutrition data | FastMCP · httpx · Pydantic |
 
 ### 🛠️ Tools I use
 

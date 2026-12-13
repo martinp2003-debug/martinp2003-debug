@@ -30,7 +30,7 @@ Interested in distributed systems, software engineering at scale, and physical A
 
 ### 🛠️ Tools I use
 
-`Python` · `PyTorch` · `MuJoCo` · `MCP` · `OpenAI Agents SDK` · `FastAPI` · `PostgreSQL` · `Docker` · `uv` · `Git`
+`Python` · `PyTorch` · `MuJoCo` · `MCP` · `FastAPI` · `PostgreSQL` · `Docker` · `uv` · `Git`
 
 ### 📫 Reach me
 

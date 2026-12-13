@@ -21,9 +21,17 @@ Interested in distributed systems, software engineering at scale, and physical A
 | [**tutogen**](https://github.com/lucasabuela/video_tutorial_edition) | Turns a raw screen recording into an edited video tutorial (team capstone project) | Python · JS · Docker |
 | [**My-Yazio-mcp**](https://github.com/martinp2003-debug/My-Yazio-mcp) · [on PyPI](https://pypi.org/project/yazio-mcp/) | An unofficial MCP server for YAZIO: log meals and read your food diary from Claude | Python · FastMCP · Pydantic · uv |
 
+### 🧠 Skills
+
+- **AI agents & LLMs**: tool-using agents, MCP servers
+- **Reinforcement learning**: locomotion policies for humanoid robots in simulation
+- **Backend engineering**: REST APIs, async Python, relational databases
+- **Software quality**: automated testing, strict typing, CI, publishing to PyPI
+- **Algorithms**: SAT solving (DPLL), constraint languages
+
 ### 🛠️ Tools I use
 
-`Python` · `PyTorch` · `MuJoCo` · `MCP` · `OpenAI Agents SDK` · `uv` · `Docker` · `Git`
+`Python` · `PyTorch` · `MuJoCo` · `MCP` · `OpenAI Agents SDK` · `FastAPI` · `PostgreSQL` · `Docker` · `uv` · `Git`
 
 ### 📫 Reach me
 
